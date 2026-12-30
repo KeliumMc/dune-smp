@@ -1,0 +1,14 @@
+name: DuneSMP
+version: '1.0.0'
+main: com.dunesmp.plugin.DuneSMP
+api-version: '1.21.11'
+
+commands:
+  dune:
+    description: DuneSMP admin command
+    usage: /dune reroll <player> <perk>
+    permission: dunesmp.admin
+
+permissions:
+  dunesmp.admin:
+    default: op
